@@ -43,11 +43,23 @@ Benchmark commands and the caveats are in the [project README](https://github.co
 
 ---
 
+## 🧠 Applied AI portfolio
+
+| Work | What I did | Where |
+|---|---|---|
+| **LLM fine-tuning** | Fine-tuned Qwen 2.5 with LoRA/PEFT and curated the dataset | AI Engineer Intern, Commotion |
+| **Pricing system** | Built a layered XGBoost pricing system on 23,500+ records | Machine Learning Engineer, Solarpunk |
+| **Reinforcement learning** | Deep RL research internship | DA-IICT |
+
+---
+
 ## 🧰 Toolkit
 
 **Languages:** Python · C++ · C
 
 **ML systems:** PyTorch · CUDA · PyCUDA · PyOpenCL
+
+**Applied AI:** LLM fine-tuning (LoRA, PEFT) · NLP · Reinforcement learning · XGBoost
 
 **Serving and data:** FastAPI · Flask · PostgreSQL
 

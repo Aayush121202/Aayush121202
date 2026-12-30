@@ -62,16 +62,6 @@ Benchmark commands and the caveats are in the [project README](https://github.co
 
 ---
 
-## 🎓 At Columbia (Fall 2026)
-
-| Course | Project |
-|---|---|
-| **Heterogeneous Computing** (GPU programming) | Parallel scan for state-space model recurrences in CUDA |
-| **Neural Networks and Deep Learning** | Team project: Mono-Forward vs backpropagation on MLPs |
-| **Natural Language Processing** | Team project: neologism inoculation prompting against sycophancy |
-
----
-
 ## 🧰 Toolkit
 
 <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,fastapi,flask,postgres" alt="Python, C++, C, PyTorch, FastAPI, Flask, PostgreSQL" />

@@ -50,36 +50,6 @@ Benchmark commands and the caveats are in the [project README](https://github.co
 
 **Next:** a fused paged-attention kernel.
 
-### 🔍 Things that surprised me while building it
-
-<details>
-<summary><b>The GPU was mostly waiting on Python</b></summary>
-<br/>
-
-At batch size 1, the GPU sat idle for 22.66 of 28.67 ms per decode step while Python launched 1,245 kernels. CUDA graphs replay the whole forward pass with a single launch.
-</details>
-
-<details>
-<summary><b>I was copying the KV cache 7 times over</b></summary>
-<br/>
-
-The model has 2 KV heads and 14 query heads, and I expanded one to match the other before attention. Letting PyTorch group the heads more than halved the step at batch 32 with 2,048 tokens of context.
-</details>
-
-<details>
-<summary><b>My first 6.6x speedup was wrong</b></summary>
-<br/>
-
-The "static batching" baseline never actually batched. With a fair baseline, the offline throughput gain on an Apple M5 is 1.19x.
-</details>
-
-<details>
-<summary><b>Batching can change a model's output in bf16</b></summary>
-<br/>
-
-Batching shifted the logits enough to turn a small lead into an exact tie, so greedy decoding picked a different token. The same test passes in fp16 and fp32.
-</details>
-
 ---
 
 ## 🧠 Applied AI portfolio

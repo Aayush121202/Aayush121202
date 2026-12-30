@@ -70,7 +70,7 @@ The model has 2 KV heads and 14 query heads, and I expanded one to match the oth
 <summary><b>My first 6.6x speedup was wrong</b></summary>
 <br/>
 
-The "static batching" baseline never actually batched. With a fair baseline, the offline throughput gain on the same machine is 1.19x.
+The "static batching" baseline never actually batched. With a fair baseline, the offline throughput gain on an Apple M5 is 1.19x.
 </details>
 
 <details>

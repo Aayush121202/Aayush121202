@@ -1,30 +1,58 @@
-<h1 align="center">Hi 👋, I'm Aayush Patel</h1>
-<h3 align="center">A passionate ML enthusiast from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aayush121202&label=Profile%20views&color=0e75b6&style=flat" alt="aayush121202" /> </p>
+# Aayush Patel
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aayush121202" alt="aayush121202" /></a> </p>
+**M.S. in Artificial Intelligence @ Columbia University** · AI Infrastructure
 
-- 🌱 I’m currently learning **Generative AI and LLMs.**
+I work on making LLM inference fast, and on understanding why it is slow.
 
-- 💬 Ask me about **ML, Deep Learning, and NLP.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aayush-patel-57284a220)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aayushpatel.121202@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://kaggle.com/aayushpatel1212)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/aayush121202)
 
-- 📫 How to reach me **aayushpatel.121202@gmail.com**
+**Looking for Summer 2027 internships in ML infrastructure and inference.**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aayush-patel-57284a220" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aayush-patel-57284a220" height="30" width="40" /></a>
-<a href="https://kaggle.com/aayushpatel1212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="aayushpatel1212" height="30" width="40" /></a>
-<a href="https://instagram.com/aayushpatel1212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aayushpatel1212" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aayush121202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aayush121202" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/aayushpatel121202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="aayushpatel121202" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aayush121202&show_icons=true&locale=en&layout=compact" alt="aayush121202" /></p>
+## 🚀 Featured: [mini-vllm](https://github.com/Aayush121202/mini-vllm)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aayush121202&show_icons=true&locale=en" alt="aayush121202" /></p>
+An LLM inference server written from scratch to understand how systems like vLLM work. PyTorch does the matrix multiplications; memory management, scheduling, batching and streaming are my own code.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aayush121202&" alt="aayush121202" /></p>
+```mermaid
+flowchart LR
+    A[OpenAI-compatible API] --> B[Scheduler<br/>continuous batching]
+    B --> C[Model<br/>Qwen2.5]
+    C --> D[Sampler]
+    D -->|streamed tokens| A
+    B <--> E[(Paged KV cache<br/>+ prefix cache)]
+    C <--> E
+```
+
+| What | Result | Measured on |
+|---|---|---|
+| CUDA-graph decode: median time per token when serving | **28.1 → 5.9 ms** | NVIDIA L4, 2 requests/s |
+| Continuous vs static batching: median time to first token | **491 → 25 ms** | Apple M5, 8 requests/s |
+| Same comparison on a data-center GPU | **741 → 30 ms** | NVIDIA T4, 8 requests/s |
+
+Benchmark commands and the caveats are in the [project README](https://github.com/Aayush121202/mini-vllm#results).
+
+**Next:** a fused paged-attention kernel.
+
+---
+
+## 🧰 Toolkit
+
+**Languages:** Python · C++ · C
+
+**ML systems:** PyTorch · CUDA · PyCUDA · PyOpenCL
+
+**Serving and data:** FastAPI · Flask · PostgreSQL
+
+---
+
+## 💬 Ask me about
+
+KV caching, continuous batching, GPU kernels, or why a decode step can spend most of its time waiting on Python.
